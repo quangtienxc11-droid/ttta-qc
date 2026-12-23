@@ -6,9 +6,9 @@
       "name": "TTTA QC",
       "description": "Kiểm bản vẽ nội thất theo luật TTTA: vẽ mây lỗi, duyệt lỗi, gửi phản hồi. Chạy offline.",
       "author": "TTT Architects",
-      "package": "https://raw.githubusercontent.com/quangtienxc11-droid/ttta-qc/main/ttta-qc-0.2.60.oppx",
-      "version": "0.2.60",
-      "sha256": "23459f9a7fb5c34f55b70a23a5d89df7e8768b84c2bb5869b799d450f2a6707e",
+      "package": "https://raw.githubusercontent.com/quangtienxc11-droid/ttta-qc/main/ttta-qc-0.2.61.oppx",
+      "version": "0.2.61",
+      "sha256": "6c97a8bc374200e085e5859c38f47f009332eef73d8243b97ac36e6dcc261f05",
       "homepage": "https://github.com/quangtienxc11-droid/ttta-qc",
       "tags": [
         "qc",
